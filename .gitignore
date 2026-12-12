@@ -24,3 +24,6 @@ kaggle.json
 /data/images/
 /data/students_clean.csv
 /figures/gpa_attendance.png
+
+# Lab 12 generated files
+/data/sensor/
